@@ -138,7 +138,7 @@ def build_breadcrumbs(rel_dir: str) -> str:
             crumbs.append(
                 f'<a href="/?dir={urllib.parse.quote(path)}">{html.escape(segment)}</a>'
             )
-    return f'<div class="breadcrumbs">Путь: {" / ".join(cumbs)}</div>'
+    return f'<div class="breadcrumbs">Путь: {" / ".join(crumbs)}</div>'
 
 
 def browser_url(rel_dir: str = "") -> str:
